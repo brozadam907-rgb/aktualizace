@@ -1,14 +1,8 @@
 {
- "verze": "2.1",
+ "verze": "2.2",
  "datum": "2026-12-23",
  "polozky": [
-  "Launchpad se všemi aplikacemi",
-  "Soubory – nový správce souborů se složkou Aplikace",
-  "Nabídka IQU místo nabídky Start",
-  "Nabídky na pravé tlačítko ve stylu Macu",
-  "Nové okno pro heslo a povolení aplikací",
-  "Ochrana proti zamrznutí při nedostatku paměti",
-  "Aplikace v Docku jdou přidávat a odebírat",
-  "Aktualizace bez hesla"
+  "Hlasitost a jas: nové okno ve stylu Macu při zvyšování a snižování",
+  "Launchpad, Soubory, IQU menu, nová okna pro heslo a povolení, ochrana proti zamrznutí (z verze 2.1)"
  ]
 }

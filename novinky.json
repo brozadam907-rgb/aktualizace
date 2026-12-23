@@ -1,8 +1,9 @@
 {
- "verze": "2.2",
+ "verze": "2.3",
  "datum": "2026-12-23",
  "polozky": [
-  "Hlasitost a jas: nové okno ve stylu Macu při zvyšování a snižování",
-  "Launchpad, Soubory, IQU menu, nová okna pro heslo a povolení, ochrana proti zamrznutí (z verze 2.1)"
+  "IQU TV je teď v počítači předinstalované (najdeš ho v Docku a v Launchpadu)",
+  "Aktualizace IQU OS jsou povinné: když vyjde nová verze, počítač tě požádá o aktualizaci",
+  "Obsahuje i všechno z verzí 2.1 a 2.2"
  ]
 }

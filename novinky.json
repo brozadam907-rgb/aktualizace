@@ -1,10 +1,8 @@
 {
- "verze": "2.0",
+ "verze": "2.0.1",
  "datum": "2026-12-23",
  "polozky": [
-  "První verze IQU OS 2.0",
-  "Nastavení ve stylu Macu",
-  "IQU Obchod s aplikacemi",
-  "Aktualizace přímo od IQU"
+  "IQU Obchod ukazuje průběh stahování v procentech",
+  "Opravy aktualizací IQU OS"
  ]
 }

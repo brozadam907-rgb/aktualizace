@@ -1,14 +1,14 @@
 Package: iqu-desktop
-Version: 2.0.1
+Version: 2.1
 Architecture: all
 Maintainer: IQU <aktualizace@iqu-os.local>
-Installed-Size: 48
-Depends: python3, python3-gi, plank, xfce4-panel
+Installed-Size: 384
+Depends: python3, python3-gi, plank, xfce4-panel, earlyoom, libnotify-bin, dosfstools, libpolkit-agent-1-0
 Section: x11
 Priority: optional
 Description: IQU OS - vzhled a aplikace
  Vzhled IQU OS, Nastaveni, IQU Obchod, prihlaseni, registrace a start.
-Filename: ./iqu-desktop_2.0.1_all.deb
-Size: 9140
-MD5sum: cdda3298061823e18a8910e291e9c140
-SHA256: 412a343b75161d47d49b8071d246427fc86a4df8a3e94c5803c5e41b47265fa2
+Filename: ./iqu-desktop_2.1_all.deb
+Size: 50316
+MD5sum: ac6ccd96ba7b5860639049a488a713f0
+SHA256: 6c5c76cfb2f3841b65797d89645625e87d085140082186908744bc2dc098a444

@@ -1,9 +1,12 @@
 {
- "verze": "2.3",
- "datum": "2026-12-23",
+ "verze": "2.3.1",
+ "datum": "2026-12-24",
+ "povinna": true,
  "polozky": [
-  "IQU TV je teď v počítači předinstalované (najdeš ho v Docku a v Launchpadu)",
-  "Aktualizace IQU OS jsou povinné: když vyjde nová verze, počítač tě požádá o aktualizaci",
+  "Důležitá aktualizace IQU OS",
+  "IQU TV je v počítači předinstalované (najdeš ho v Docku a v Launchpadu)",
+  "Oprava: ukazatel jasu ve stylu Macu teď funguje i na noteboocích, kde jas mění klávesy přímo",
+  "Povinné jsou jen důležité aktualizace – ostatní si nainstaluješ, kdy chceš",
   "Obsahuje i všechno z verzí 2.1 a 2.2"
  ]
 }

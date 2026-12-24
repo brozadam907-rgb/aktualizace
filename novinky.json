@@ -1,12 +1,13 @@
 {
- "verze": "2.3.2",
+ "verze": "2.4",
  "datum": "2026-12-24",
- "povinna": true,
+ "povinna": false,
  "polozky": [
-  "Oprava: tapeta na ploše se teď ukáže vždy, i po restartu počítače",
-  "IQU TV je v počítači předinstalované (najdeš ho v Docku a v Launchpadu)",
-  "Oprava ukazatele jasu ve stylu Macu",
-  "Povinné jsou jen důležité aktualizace – ostatní si nainstaluješ, kdy chceš",
-  "Obsahuje i všechno z verzí 2.1–2.3.1"
+  "Rodina a Čas u obrazovky: dětské účty, denní limity pro hry, videa, sociální sítě a web",
+  "Večerní klid, povolené aplikace a bezpečný web bez stránek pro dospělé",
+  "Dítě tě může požádat o víc času – schválíš to svým heslem",
+  "Nová aplikace Rodina s přehledem času u obrazovky",
+  "Obchod se teď jmenuje Marketplace a má nový vzhled jako na Macu",
+  "Obsahuje i všechno z verzí 2.1–2.3.3"
  ]
 }

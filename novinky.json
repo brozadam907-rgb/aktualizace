@@ -1,14 +1,11 @@
 {
- "verze": "2.7",
+ "verze": "2.7.1",
  "datum": "2026-12-25",
  "povinna": true,
  "polozky": [
-  "Jack: nový hlasový pomocník, který mluví česky a ovládá počítač na tvoje přání",
-  "Zavoláš ho klávesami Super+J nebo žlutou tváří v Docku",
-  "Otevře aplikace, změní hlasitost, nastaví připomenutí a budík, píše za tebe, kliká na tlačítka a najde soubory",
-  "Tvůj hlas se zpracovává přímo v počítači a poslouchá jen, když ho zavoláš",
-  "Oprava startu: před načítací obrazovkou už se neukazuje text „Loading Linux“",
-  "Dock po přihlášení naběhne spolehlivěji",
-  "Obsahuje i všechno z verzí 2.1–2.6"
+  "Nová aplikace Akcie: sleduj ceny akcií, indexů a kryptoměn",
+  "Velký graf za den, týden, měsíc, půl roku, rok i 5 let – najeď myší a uvidíš cenu v kterýkoli den",
+  "Přidáš si jakoukoli akcii, třeba ČEZ, Apple nebo Bitcoin, a cenu ukáže i v korunách",
+  "Obsahuje i všechno z verze 2.7 (Jack) a starších"
  ]
 }

@@ -1,14 +1,12 @@
 {
- "verze": "2.5",
+ "verze": "2.6",
  "datum": "2026-12-25",
  "povinna": true,
  "polozky": [
-  "Celý systém v novém stylu IQU: zaoblené okna, tlačítka, dialogy i výběr souborů",
-  "Nové ikony složek, vlastní kurzor a tlačítka oken vlevo jako na Macu",
-  "Soubory jako Finder: štítky v barvách, cesta dole a koš, který ukáže, že je plný",
-  "Aplikace, které používáš, jsou teď i v horní liště – pravým tlačítkem je zobrazíš nebo ukončíš",
-  "Rodina s IQU účtem: přihlášení e-mailem, pozvánky kódem a žádosti dětí, které schválíš odkudkoli",
-  "Průhledná oznámení a okna (nastavíš v Nastavení → Vzhled)",
-  "Obsahuje i všechno z verzí 2.1–2.4"
+  "Tichý start: po zapnutí už žádné menu ani text, rovnou logo IQU",
+  "Načítací obrazovka naběhne hned od začátku",
+  "Nové realistické ikony pro všechny aplikace v systému – Terminál, Poznámky, Obrázky, nastavení a další",
+  "Nová ikona aplikace Soubory",
+  "Obsahuje i všechno z verzí 2.1–2.5 (celý nový vzhled a Rodinu)"
  ]
 }

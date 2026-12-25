@@ -1,13 +1,14 @@
 {
- "verze": "2.4",
- "datum": "2026-12-24",
- "povinna": false,
+ "verze": "2.5",
+ "datum": "2026-12-25",
+ "povinna": true,
  "polozky": [
-  "Rodina a Čas u obrazovky: dětské účty, denní limity pro hry, videa, sociální sítě a web",
-  "Večerní klid, povolené aplikace a bezpečný web bez stránek pro dospělé",
-  "Dítě tě může požádat o víc času – schválíš to svým heslem",
-  "Nová aplikace Rodina s přehledem času u obrazovky",
-  "Obchod se teď jmenuje Marketplace a má nový vzhled jako na Macu",
-  "Obsahuje i všechno z verzí 2.1–2.3.3"
+  "Celý systém v novém stylu IQU: zaoblené okna, tlačítka, dialogy i výběr souborů",
+  "Nové ikony složek, vlastní kurzor a tlačítka oken vlevo jako na Macu",
+  "Soubory jako Finder: štítky v barvách, cesta dole a koš, který ukáže, že je plný",
+  "Aplikace, které používáš, jsou teď i v horní liště – pravým tlačítkem je zobrazíš nebo ukončíš",
+  "Rodina s IQU účtem: přihlášení e-mailem, pozvánky kódem a žádosti dětí, které schválíš odkudkoli",
+  "Průhledná oznámení a okna (nastavíš v Nastavení → Vzhled)",
+  "Obsahuje i všechno z verzí 2.1–2.4"
  ]
 }

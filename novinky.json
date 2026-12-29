@@ -1,7 +1,7 @@
 {
  "verze": "3.0",
  "datum": "2026-12-29",
- "povinna": false,
+ "povinna": true,
  "polozky": [
   "Nový Dock jako na Macu: plynulé zvětšování, náhledy minimalizovaných oken, složka Stažené a přetahování ikon",
   "Horní lišta má barvu podle tapety a písmo se samo ztmaví nebo zesvětlí",

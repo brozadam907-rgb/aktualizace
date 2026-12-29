@@ -1,13 +1,15 @@
 {
- "verze": "2.8",
- "datum": "2026-12-26",
- "povinna": true,
+ "verze": "3.0",
+ "datum": "2026-12-29",
+ "povinna": false,
  "polozky": [
-  "Ovládací centrum v horní liště: Wi-Fi, Bluetooth, režim Letadlo, Nerušit, jas, zvuk i hudba na jednom místě",
-  "Nový panel Bluetooth: vidíš svoje zařízení a jedním kliknutím je připojíš",
-  "Aplikace jako Chrome, Roblox nebo Spotify mají ikonu na bílé dlaždici",
-  "Nastavení má vlastní ikonu IQU",
-  "Jack: když mu řekneš Napiš, zapíše už jen samotný text",
-  "Obsahuje i všechno z verze 2.7.1 (Akcie) a starších"
+  "Nový Dock jako na Macu: plynulé zvětšování, náhledy minimalizovaných oken, složka Stažené a přetahování ikon",
+  "Horní lišta má barvu podle tapety a písmo se samo ztmaví nebo zesvětlí",
+  "IQU Security Integrity: hlídá jádro a systém před viry a cizími zásahy",
+  "Klíčenka se už sama neptá, vlastní si vytvoříš v Nastavení",
+  "Marketplace má aplikaci měsíce a aplikace přímo od IQU",
+  "Programy .deb, .AppImage i programy pro Windows otevřeš dvojklikem",
+  "Lepší podpora videí, fotek z iPhonu, disků z Windows, tiskáren, skenerů a herních ovladačů",
+  "Vlastní stránky pro displeje, zvuk, myš, baterii a Bluetooth"
  ]
 }

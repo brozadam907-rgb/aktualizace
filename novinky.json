@@ -1,8 +1,12 @@
 {
- "verze": "3.0.1",
+ "verze": "3.0.2",
  "datum": "2026-12-29",
- "povinna": false,
+ "povinna": true,
  "polozky": [
+  "Oprava: horní lišta se sama vrátí, když zmizí",
+  "Oprava: Dock a jeho nabídky nemůžou blokovat klikání",
+  "Nastavení Docku je jen v Nastavení → Plocha a Dock",
+  "Nahlášení problému: Nastavení → Obecné nebo Ctrl + Alt + P",
   "Dock se schová, když je okno přes celou obrazovku (ukáže se, když sjedeš myší dolů)",
   "Nový Dock jako na Macu: plynulé zvětšování, náhledy minimalizovaných oken, složka Stažené a přetahování ikon",
   "Horní lišta má barvu podle tapety a písmo se samo ztmaví nebo zesvětlí",

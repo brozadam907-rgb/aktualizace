@@ -1,7 +1,7 @@
 {
  "verze": "3.0.1",
  "datum": "2026-12-29",
- "povinna": true,
+ "povinna": false,
  "polozky": [
   "Dock se schová, když je okno přes celou obrazovku (ukáže se, když sjedeš myší dolů)",
   "Nový Dock jako na Macu: plynulé zvětšování, náhledy minimalizovaných oken, složka Stažené a přetahování ikon",

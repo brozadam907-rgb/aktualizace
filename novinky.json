@@ -1,9 +1,11 @@
 {
- "verze": "3.0.2",
+ "verze": "3.0.3",
  "datum": "2026-12-29",
  "povinna": true,
  "polozky": [
-  "Oprava: horní lišta se sama vrátí, když zmizí",
+  "Oprava: horní lišta je zase nahoře a když ji něco rozbije, sama se vrátí",
+  "Barevná tlačítka oken vlevo i v Discordu a podobných programech",
+  "Z Docku zmizelo cizí nastavení lišty",
   "Oprava: Dock a jeho nabídky nemůžou blokovat klikání",
   "Nastavení Docku je jen v Nastavení → Plocha a Dock",
   "Nahlášení problému: Nastavení → Obecné nebo Ctrl + Alt + P",
